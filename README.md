@@ -1,13 +1,19 @@
 ## Hi 👋 I'm Avinashh
-<br>📊 Data Science Enthusiast | 💻 Software & Web Developer | 🚀 Problem Solver<br><br>🌟 About Me<br>🎓 Pursuing B.Tech in CSE (Data Science & Analytics) @ Sharda University<br>💻 Skilled in C, Java, Python, and now exploring Frontend Web Development (HTML, CSS, JavaScript, React)<br>📈 Passionate about , machine learning, and real-time systems<br>🧠 Practicing DSA & algorithms to sharpen logic and problem-solving<br>🤝 Always open to hackathons, collaborations, and freelance opportunities
+<br>📊 Data Science Enthusiast | 💻 Software & Web Developer | 🚀 Problem Solver<br>
+### 🌟 About Me
+🎓 Pursuing B.Tech in CSE (Data Science & Analytics) @ Sharda University<br>💻 Skilled in C, Java, Python, and now exploring Frontend Web Development (HTML, CSS, JavaScript, React)<br>📈 Passionate about , machine learning, and real-time systems<br>🧠 Practicing DSA & algorithms to sharpen logic and problem-solving<br>🤝 Always open to hackathons, collaborations, and freelance opportunities
 
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/avinashh_017) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/avinash-kumar-4306632bb/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:iavinashhkr@gmail.com) 
 # 📊 LeetCode Stats  
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/AvinashKumar0710?theme=dark&font=baloo&ext=contest)
+![LeetCode Stats](https://leetcard.jacoblin.cool/AvinashKumar0710?theme=dark&font=baloo&ext=heatmap)
 
+
+### 🔤 Most Used Languages  
+- **Java** ☕ (Primary)  
+- **Python** 🐍  
 
 # 💻 Tech Stack  
 
